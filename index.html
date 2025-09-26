@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NIKE</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Smooch+Sans:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- <link rel="stylesheet" href="reset.css" /> -->
+  </head>
+  <style type="text/tailwindcss">
+    @theme {
+      --font-heading: "Smooch Sans", sans-serif;
+
+      --color-susu: red;
+      --color-musi: oklch(64.8% 0.2 131.684);
+      --color-primary: #2cbf9d;
+      --color-secondary: #00b289;
+    }
+  </style>
+
+  <body class="bg-violet-100">
+    <!-- Header start -->
+    <div class="header">
+      <img class="logo" src="logos/pexels-mnzoutfits-1598505.jpg" alt="Logo" />
+      <div class="button-container">
+        <a href="#">Products</a>
+        <a href="#">Template</a>
+        <a href="#">Pricing</a>
+        <a href="#">Reviews</a>
+      </div>
+      <div>
+        <a href="#" class="btn">LOG IN</a>
+        <a href="#" class="btn-here">START HERE</a>
+      </div>
+    </div>
+    <!-- Header end -->
+    <!--  pricing section start -->
+    <div class="max-w-[800px] flex justify-between mx-auto mt-30">
+      <h3 class="text-3xl font-semibold font-heading">Plans & Pricing</h3>
+      <!-- time duration start -->
+      <div class="flex items-center gap-1 font-heading text-[26px]">
+        <span>Monthly</span>
+        <label
+          for="price-switch"
+          class="group w-14 flex justify-start items-center cursor-pointer p-1 bg-primary rounded-[200px]"
+        >
+          <div
+            class="group-has-[input:checked]:translate-x-5.5 duration-200 bg-white rounded-full size-6"
+          >
+            <input type="checkbox" id="price-switch" hidden />
+          </div>
+        </label>
+        <span>Yearly</span>
+      </div>
+      <!-- time duration end -->
+    </div>
+    <!-- pricing section end -->
+
+    <!-- Product section start-->
+    <!-- first product section start -->
+    <div class="max-w-[800px] flex mx-auto mt-12 justify-between gap-10">
+      <div
+        class="border bg-violet-100 border-black/5 shadow-2xl rounded-sm flex-1 px-12 py-14"
+      >
+        <h3 class="text-3xl font-semibold font-heading">Workflow</h3>
+        <div class="border-transparent mt-7">
+          <span class="text-4xl relative ml-3"
+            >19
+            <span class="absolute -top-1 right-full text-2xl font-bold"
+              >$
+            </span> </span
+          ><span>/MONTH</span>
+          <hr class="mt-6 border-secondary border-1" />
+          <div class="border-transparent mt-5">
+            <ul>
+              <li>unlimited clients & Projects</li>
+              <li>Proposals</li>
+              <li>Contracts</li>
+              <li>Invoicing & Payments</li>
+              <li>Client CRM</li>
+              <li>Project Management</li>
+              <li>Task & Time Tracking</li>
+              <li>iOS, Andorid, Chrome, & Mac Apps</li>
+            </ul>
+          </div>
+          <div>
+            <a
+              href="#"
+              class="block border text-center mt-5 bg-primary text-white py-2"
+              >START HERE</a
+            >
+          </div>
+        </div>
+      </div>
+      <!-- first product section end -->
+      <!-- second product section start -->
+      <div
+        class="border border-black/5 bg-violet-100 relative shadow-2xl rounded-sm flex-1 mx-auto py-14 px-12"
+      >
+        <h3 class="text-3xl font-semibold font-heading">Workflow Plus</h3>
+        <div class="border-transparent mt-7">
+          <span class="text-4xl relative ml-3"
+            >29
+            <span class="absolute -top-1 right-full text-2xl font-bold"
+              >$
+            </span> </span
+          ><span>/MONTH</span>
+          <hr class="mt-6 border-secondary border-1" />
+          <div class="border-transparent mt-5">
+            <ul>
+              <li>Everything in Workflow, plus...</li>
+              <li>White-labelled client experience</li>
+              <li>Client forms and questionnaries</li>
+              <li>Workflow automations</li>
+              <li>Subcontracting (client-mode)</li>
+              <li>Calendly integration</li>
+              <li>Client portal</li>
+              <li>Piority support</li>
+            </ul>
+          </div>
+          <div>
+            <a
+              href="#"
+              class="block border text-center mt-5 bg-primary text-white py-2"
+              >START HERE</a
+            >
+          </div>
+        </div>
+      </div>
+      <!-- second product section end-->
+    </div>
+
+    <!-- product section end -->
+    <!-- add-ons secton start -->
+    <div
+      class="max-w-[800px] mx-auto mt-17 text-[35px] font-heading text-center"
+    >
+      Super Charge your work with add-ons
+    </div>
+    <!-- first add section start -->
+    <div
+      class="border justify-between border-black/2 rounded-sm shadow-lg flex max-w-[800px] mx-auto mt-8 pl-8 p-2"
+    >
+      <div>
+        <div class="font-heading font-bold text-2xl mx-auto mt-3">
+          Collaborators
+        </div>
+        <div class="font-heading mx-auto mb-5 text-[18px]">
+          Invite other users to specific projects for limited access and
+          functionality.
+        </div>
+      </div>
+      <div class="mt-6 font-bold text-[34px] font-heading mx-auto ml-[275px]">
+        FREE
+      </div>
+    </div>
+    <!-- first add sections end -->
+    <!-- Second add section start -->
+    <div
+      class="border justify-start pl-8 border-black/2 rounded-sm shadow-lg flex max-w-[800px] mx-auto mt-2 p-4"
+    >
+      <div>
+        <div class="font-heading text-2xl mx-auto font-bold mt-3">Partners</div>
+        <div class="font-heading mx-auto mb-5 text-[18px]">
+          Invite other users for full account access and company management.
+        </div>
+      </div>
+      <div class="ml-[290px] mt-5">
+        <div>
+          <span class="text-[40px] leading-none ml-6 font-heading font-semibold"
+            >$9</span
+          >
+        </div>
+        <div>
+          <span class="text-[18px] ml-[14px] font-heading">/MONTH</span>
+        </div>
+      </div>
+    </div>
+    <!-- second add section end -->
+    <!-- third add section start -->
+    <div
+      class="border justify-start pl-8 border-black/2 rounded-lg shadow-lg flex max-w-[800px] mx-auto mt-2 p-6"
+    >
+      <div>
+        <div class="font-heading text-2xl font-bold mx-auto mt-3">Nike Tax</div>
+        <div class="font-heading mx-auto text-[18px]">
+          Track expenses, identify write-offs, and estimate quarterly taxes
+          easily.
+        </div>
+        <div class="mx-auto leading-none">
+          <a
+            href="Nike.html"
+            class="text-primary font-heading text-[16 px] font-bold"
+            >LEARN MORE</a
+          >
+        </div>
+      </div>
+      <div class="mt-5 ml-[280px]">
+        <div>
+          <span class="text-[35px] leading-none ml-5 font-heading font-semibold"
+            >$10</span
+          >
+        </div>
+        <div>
+          <span class="text-[18px] ml-[14px] font-heading">/MONTH</span>
+        </div>
+      </div>
+    </div>
+    <!-- third add section end -->
+    <!-- add-ons section end -->
+    <!-- advertisement section start -->
+
+    <div
+      class="border bg-sky-100 shadow-lg justify-between border-black/10 rounded-lg p-[60px] flex max-w-[800px] mx-auto mt-17"
+    >
+      <div class="mr-5 font-heading font-medium text-[46px]">
+        <div>It's <span class="text-primary">your</span> business.</div>
+        <div>We're here to help it grow.</div>
+      </div>
+      <div class="mt-10">
+        <a
+          href="#"
+          class="block border font-medium mx-auto bg-secondary text-white border-black/10 px-9 py-2 font-heading text-[20px] rounded-xs"
+          >START HERE</a
+        >
+      </div>
+    </div>
+    <!-- advertisement section end -->
+    <!-- FAQ section started -->
+    <div
+      class="text-secondary max-w-[800px] mx-auto mt-13 text-[28px] text-center"
+    >
+      Frequently Asked Questions
+    </div>
+    <!-- first FAQ question start -->
+    <div class="group max-w-[620px] font-heading mx-auto text-[26px] mt-4">
+      <label
+        for="faq1"
+        class="flex w-full justify-between items-center cursor-pointer"
+        >How does the 14 day free trial work?
+
+        <svg
+          class="group-has-[input:checked]:rotate-180 transtition-all duration-200"
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+        >
+          <path
+            fill="none"
+            stroke="currentColor"
+            stroke-dasharray="12"
+            stroke-dashoffset="12"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M12 16l-7 -7M12 16l7 -7"
+          >
+            <animate
+              fill="freeze"
+              attributeName="stroke-dashoffset"
+              dur="0.3s"
+              values="12;0"
+            />
+          </path>
+        </svg>
+      </label>
+
+      <input type="checkbox" id="faq1" hidden />
+      <div class="text-[20px] px-3 hidden group-has-[input:checked]:block">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. A temporibus
+        est libero repellat, distinctio facere voluptate perspiciatis iusto quae
+        provident.
+      </div>
+    </div>
+    <!-- first FAQ question end -->
+    <!-- second FAQ question start -->
+
+    <div class="group max-w-[620px] font-heading mx-auto text-[26px] mt-1">
+      <label
+        for="faq2"
+        class="flex w-full justify-between items-center cursor-pointer"
+        >Can I Change plans anytime?
+
+        <svg
+          class="group-has-[input:checked]:rotate-180 transtition-all duration-200"
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+        >
+          <path
+            fill="none"
+            stroke="currentColor"
+            stroke-dasharray="12"
+            stroke-dashoffset="12"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M12 16l-7 -7M12 16l7 -7"
+          >
+            <animate
+              fill="freeze"
+              attributeName="stroke-dashoffset"
+              dur="0.3s"
+              values="12;0"
+            />
+          </path>
+        </svg>
+      </label>
+
+      <input type="checkbox" id="faq2" hidden />
+      <div class="text-[20px] px-3 hidden group-has-[input:checked]:block">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. A temporibus
+        est libero repellat, distinctio facere voluptate perspiciatis iusto quae
+        provident.
+      </div>
+    </div>
+    <!-- second FAQ question end -->
+    <!-- third FAQ question start -->
+    <div class="group max-w-[620px] font-heading mx-auto text-[26px] mt-1">
+      <label
+        for="faq3"
+        class="flex w-full justify-between items-center cursor-pointer"
+        >How do I pause my Nike subscription?
+
+        <svg
+          class="group-has-[input:checked]:rotate-180 transtition-all duration-200"
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+        >
+          <path
+            fill="none"
+            stroke="currentColor"
+            stroke-dasharray="12"
+            stroke-dashoffset="12"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M12 16l-7 -7M12 16l7 -7"
+          >
+            <animate
+              fill="freeze"
+              attributeName="stroke-dashoffset"
+              dur="0.3s"
+              values="12;0"
+            />
+          </path>
+        </svg>
+      </label>
+
+      <input type="checkbox" id="faq3" hidden />
+      <div class="text-[20px] px-3 hidden group-has-[input:checked]:block">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. A temporibus
+        est libero repellat, distinctio facere voluptate perspiciatis iusto quae
+        provident.
+      </div>
+    </div>
+    <!-- third FAQ question end -->
+    <!--fourth FAQ question start -->
+    <div class="group max-w-[620px] font-heading mx-auto text-[26px] mt-1">
+      <label
+        for="faq4"
+        class="flex w-full justify-between items-center cursor-pointer"
+        >What is your refund policy?
+
+        <svg
+          class="group-has-[input:checked]:rotate-180 transtition-all duration-200"
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+        >
+          <path
+            fill="none"
+            stroke="currentColor"
+            stroke-dasharray="12"
+            stroke-dashoffset="12"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M12 16l-7 -7M12 16l7 -7"
+          >
+            <animate
+              fill="freeze"
+              attributeName="stroke-dashoffset"
+              dur="0.3s"
+              values="12;0"
+            />
+          </path>
+        </svg>
+      </label>
+
+      <input type="checkbox" id="faq4" hidden />
+      <div class="text-[20px] px-3 hidden group-has-[input:checked]:block">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. A temporibus
+        est libero repellat, distinctio facere voluptate perspiciatis iusto quae
+        provident.
+      </div>
+    </div>
+    <!-- fourth FAQ question end -->
+
+    <!-- FAQ section ended -->
+
+    <!-- last section  start-->
+
+    <!-- first section product & pricing start -->
+    <div class="justify-between flex mx-auto max-w-[800px] mt-12">
+      <div class="mx-auto h-140 w-60">
+        <p class="font-semibold font-heading text-[20px]">PRODUCT</p>
+        <br />
+        <ul>
+          <li>
+            <a href="#" class="font-heading text-[18px] text-gray-800"
+              >Proposals</a
+            >
+          </li>
+          <li>
+            <a href="#" class="font-heading text-[18px] text-gray-800"
+              >Contracts</a
+            >
+          </li>
+          <li>
+            <a href="#" class="font-heading text-[18px] text-gray-800"
+              >Invoicing</a
+            >
+          </li>
+          <li>
+            <a href="#" class="font-heading text-[18px] text-gray-800"
+              >Client CRM
+            </a>
+          </li>
+          <li>
+            <a href="#" class="font-heading text-[18px] text-gray-800"
+              >Time Tracking</a
+            >
+          </li>
+          <li>
+            <a href="#" class="font-heading text-[18px] text-gray-800"
+              >Task Tracking</a
+            >
+          </li>
+          <li>
+            <a href="#" class="font-heading text-[18px] text-gray-800">Forms</a>
+          </li>
+          <li>
+            <a href="#" class="font-heading text-[18px] text-gray-800"
+              >Accounting</a
+            >
+          </li>
+          <li>
+            <a href="#" class="font-heading text-[18px] text-gray-800"
+              >Nike Tax</a
+            >
+          </li>
+          <li>
+            <a href="#" class="font-heading text-[18px] text-gray-800"
+              >Nike Cash</a
+            >
+          </li>
+        </ul>
+        <br />
+
+        <p class="text-primary font-heading font-bold text-[20px]">Pricing</p>
+        <ul>
+          <li class="text-gray-800 font-heading text-[18px]">Nike Reviews</li>
+        </ul>
+      </div>
+      <!-- first section product & pricing end -->
+      <!-- second section Free resources & templates start -->
+
+      <div class="mx-auto h-150 w-60">
+        <p class="font-semibold font-heading text-[20px]">FREE RESOURCES</p>
+        <br />
+        <ul>
+          <li class="text-gray-800 font-heading text-[18px]">
+            Freelance Resources
+          </li>
+          <li class="text-gray-800 font-heading text-[18px]">
+            Freelance Blog by Nike
+          </li>
+          <li class="text-gray-800 font-heading text-[18px]">
+            How to Write a Contract
+          </li>
+          <li class="text-gray-800 font-heading text-[18px]">
+            Online Signature Maker
+          </li>
+          <br />
+          <li class="text-gray-800 font-heading text-[18px]">
+            Self-Employed Taxes Hub
+          </li>
+          <li class="text-gray-800 font-heading text-[18px]">
+            Self-Employed Tax Calculator
+          </li>
+          <li class="text-gray-800 font-heading text-[18px]">
+            Self-Employed Tax Deductions
+          </li>
+          <br />
+          <p class="font-heading font-semibold text-[20px]">Template</p>
+          <li>
+            <label
+              for="faq1"
+              class="flex text-gray-800 w-full items-center cursor-pointer font-heading text-[18x]"
+              >Invoice Template
+
+              <svg
+                class="group-has-[input:checked]:rotate-180 transtition-all duration-200"
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-dasharray="12"
+                  stroke-dashoffset="12"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 16l-7 -7M12 16l7 -7"
+                >
+                  <animate
+                    fill="freeze"
+                    attributeName="stroke-dashoffset"
+                    dur="0.3s"
+                    values="12;0"
+                  />
+                </path>
+              </svg>
+            </label>
+          </li>
+          <li>
+            <label
+              for="faq1"
+              class="flex text-gray-800 w-full items-center cursor-pointer font-heading text-[18x]"
+              >Proposal Template
+
+              <svg
+                class="group-has-[input:checked]:rotate-180 transtition-all duration-200"
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-dasharray="12"
+                  stroke-dashoffset="12"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 16l-7 -7M12 16l7 -7"
+                >
+                  <animate
+                    fill="freeze"
+                    attributeName="stroke-dashoffset"
+                    dur="0.3s"
+                    values="12;0"
+                  />
+                </path>
+              </svg>
+            </label>
+          </li>
+          <li>
+            <label
+              for="faq1"
+              class="flex text-gray-800 w-full items-center cursor-pointer font-heading text-[18x]"
+              >Contract Template
+
+              <svg
+                class="group-has-[input:checked]:rotate-180 transtition-all duration-200"
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-dasharray="12"
+                  stroke-dashoffset="12"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 16l-7 -7M12 16l7 -7"
+                >
+                  <animate
+                    fill="freeze"
+                    attributeName="stroke-dashoffset"
+                    dur="0.3s"
+                    values="12;0"
+                  />
+                </path>
+              </svg>
+            </label>
+          </li>
+          <li>
+            <label
+              for="faq1"
+              class="flex text-gray-800 w-full items-center cursor-pointer font-heading text-[18x]"
+              >Agreement Template
+
+              <svg
+                class="group-has-[input:checked]:rotate-180 transtition-all duration-200"
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-dasharray="12"
+                  stroke-dashoffset="12"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 16l-7 -7M12 16l7 -7"
+                >
+                  <animate
+                    fill="freeze"
+                    attributeName="stroke-dashoffset"
+                    dur="0.3s"
+                    values="12;0"
+                  />
+                </path>
+              </svg>
+            </label>
+          </li>
+          <li>
+            <label
+              for="faq1"
+              class="flex text-gray-800 w-full items-center cursor-pointer font-heading text-[18x]"
+              >Scope of Work Template
+
+              <svg
+                class="group-has-[input:checked]:rotate-180 transtition-all duration-200"
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-dasharray="12"
+                  stroke-dashoffset="12"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 16l-7 -7M12 16l7 -7"
+                >
+                  <animate
+                    fill="freeze"
+                    attributeName="stroke-dashoffset"
+                    dur="0.3s"
+                    values="12;0"
+                  />
+                </path>
+              </svg>
+            </label>
+          </li>
+          <li>
+            <label
+              for="faq1"
+              class="flex text-gray-800 w-full items-center cursor-pointer font-heading text-[18x]"
+              >Quote Template
+
+              <svg
+                class="group-has-[input:checked]:rotate-180 transtition-all duration-200"
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-dasharray="12"
+                  stroke-dashoffset="12"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 16l-7 -7M12 16l7 -7"
+                >
+                  <animate
+                    fill="freeze"
+                    attributeName="stroke-dashoffset"
+                    dur="0.3s"
+                    values="12;0"
+                  />
+                </path>
+              </svg>
+            </label>
+          </li>
+          <li>
+            <a href="#" class="font-heading text-gray-800 text-[18px]"
+              >Credit Note Template</a
+            >
+          </li>
+          <li>
+            <a href="#" class="font-heading text-gray-800 text-[18px]"
+              >Estimate Template</a
+            >
+          </li>
+        </ul>
+      </div>
+      <!-- second section Free resources & templates end -->
+      <!-- third section Nike start -->
+      <div class="mx-auto h-100 w-60">
+        <p class="font-semibold font-heading text-[20px]">NIKE</p>
+        <br />
+        <ul>
+          <li>
+            <a href="#" class="font-heading text-gray-800 text-[18px]">About</a>
+          </li>
+          <li>
+            <a href="#" class="font-heading text-gray-800 text-[18px]"
+              >Careers</a
+            >
+          </li>
+          <li>
+            <a href="#" class="font-heading text-gray-800 text-[18px]"
+              >Support</a
+            >
+          </li>
+          <li>
+            <a href="#" class="font-heading text-gray-800 text-[18px]"
+              >Linkedin</a
+            >
+          </li>
+          <li>
+            <a href="#" class="font-heading text-gray-800 text-[18px]"
+              >Twitter</a
+            >
+          </li>
+          <li>
+            <a href="#" class="font-heading text-gray-800 text-[18px]"
+              >Privacy policy</a
+            >
+          </li>
+          <li>
+            <a href="#" class="font-heading text-gray-800 text-[18px]">Legal</a>
+          </li>
+          <br />
+          <li>
+            <a href="#" class="font-heading text-gray-800 text-[18px]"
+              >Affiliates</a
+            >
+          </li>
+          <li>
+            <a href="#" class="font-heading text-gray-800 text-[18px]"
+              >Write for Us</a
+            >
+          </li>
+          <br />
+          <li>
+            <label
+              for="faq1"
+              class="flex text-gray-800 w-full items-center cursor-pointer font-heading text-[18x]"
+              >Comparisons
+
+              <svg
+                class="group-has-[input:checked]:rotate-180 transtition-all duration-200"
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-dasharray="12"
+                  stroke-dashoffset="12"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 16l-7 -7M12 16l7 -7"
+                >
+                  <animate
+                    fill="freeze"
+                    attributeName="stroke-dashoffset"
+                    dur="0.3s"
+                    values="12;0"
+                  />
+                </path>
+              </svg>
+            </label>
+          </li>
+        </ul>
+      </div>
+      <!-- third section Nike end -->
+    </div>
+    <!-- last section end -->
+  </body>
+</html>

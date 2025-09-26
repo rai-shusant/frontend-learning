@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Smooch+Sans:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <style type="text/tailwindcss">
+    @theme {
+      --font-heading: "Smooch Sans", sans-serif;
+
+      --color-susu: red;
+      --color-musi: oklch(64.8% 0.2 131.684);
+      --color-primary: #2cbf9d;
+    }
+  </style>
+  <style>
+    /* Custom CSS: Define the "open" state for JS to toggle */
+    /* This MUST be added to your project's CSS or style block */
+    .accordion-content.active {
+      max-height: 500px; /* Must be a value larger than your tallest content */
+    }
+
+    .accordion-header.active svg {
+      transform: rotate(90deg); /* Rotates the chevron down */
+    }
+  </style>
+  <body class="bg-violet-100">
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni
+      voluptatibus est, assumenda quidem deserunt ipsam hic aspernatur.
+      Praesentium, natus facilis beatae possimus non sed ut voluptatum at
+      aperiam repellat ad.
+    </p>
+
+    <div class="shadow-2xl">
+      <a href="index.html"
+        ><button
+          class="border border-black shadow-2xl flex rounded-sm bg-primary text-white"
+        >
+          HOME
+        </button></a
+      >
+      <div
+        class="max-w-xl mx-auto my-8 border border-gray-300 rounded-lg overflow-hidden"
+      >
+        <div class="accordion-item">
+          <div
+            class="accordion-header flex justify-between items-center p-4 bg-gray-100 cursor-pointer transition duration-300 hover:bg-gray-200"
+          >
+            <span class="font-semibold text-gray-800"
+              >What is Tailwind CSS?</span
+            >
+            <svg
+              class="w-5 h-5 text-gray-600 transition-transform duration-300 transform"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 5l7 7-7 7"
+              ></path>
+            </svg>
+          </div>
+          <div
+            class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-out border-t border-gray-300"
+          >
+            <p class="p-4 text-gray-600">
+              Tailwind CSS is a utility-first CSS framework for rapidly building
+              custom user interfaces.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <div
+            class="accordion-header flex justify-between items-center p-4 bg-gray-100 cursor-pointer transition duration-300 hover:bg-gray-200 border-t border-gray-300"
+          >
+            <span class="font-semibold text-gray-800">Why use Vanilla JS?</span>
+            <svg
+              class="w-5 h-5 text-gray-600 transition-transform duration-300 transform"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 5l7 7-7 7"
+              ></path>
+            </svg>
+          </div>
+          <div
+            class="accordion-content max-h-0 overflow-hidden transition-all duration-500 ease-out border-t border-gray-300"
+          >
+            <p class="p-4 text-gray-600">
+              Using Vanilla JS ensures maximum performance and avoids adding
+              unnecessary library dependencies to your project.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const accordionHeaders = document.querySelectorAll(".accordion-header");
+
+      accordionHeaders.forEach((header) => {
+        header.addEventListener("click", function () {
+          const content = this.nextElementSibling;
+          const isActive = this.classList.contains("active");
+
+          // --- Close ALL Items (Accordion Effect: Only one open at a time) ---
+          // Loop through all headers and remove the active class.
+          accordionHeaders.forEach((otherHeader) => {
+            otherHeader.classList.remove("active");
+            otherHeader.nextElementSibling.classList.remove("active");
+          });
+
+          // --- Toggle the Clicked Item ---
+          // If the item was not already active (i.e., it was closed), open it now.
+          if (!isActive) {
+            this.classList.add("active");
+            content.classList.add("active");
+          }
+        });
+      });
+    });
+  </script>
+</html>
